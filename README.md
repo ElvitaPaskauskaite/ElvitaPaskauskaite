@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Elvita Paskauskaite – CS @ TU Dublin · AI & Data · Java" width="100%">
+  <img src="https://raw.githubusercontent.com/ElvitaPaskauskaite/ElvitaPaskauskaite/main/banner.svg" alt="Elvita Paskauskaite – CS @ TU Dublin · AI & Data · Java" width="100%">
 </p>
 
 <h2 align="center">⚛️ Welcome to Elvita Paskauskaite's profile!</h2>
