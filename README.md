@@ -2,7 +2,9 @@
   <img src="https://raw.githubusercontent.com/ElvitaPaskauskaite/ElvitaPaskauskaite/main/banner.svg" alt="Elvita Paskauskaite – CS @ TU Dublin · AI & Data · Java" width="100%">
 </p>
 
-<h2 align="center">⚛️ Welcome to my profile!</h2>
+<h2 align="center">Hi, I'm Elvita 👋</h2>
+
+<p align="center">Computer Science student at TU Dublin who loves building things and learning how they work. Glad you're here!</p>
 
 
 - 🎓 Second-year **BSc Computer Science** student at **TU Dublin**, graduating 2029
