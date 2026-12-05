@@ -11,7 +11,6 @@
 - 🤖 Building AI systems from first principles in **Java**, then measuring whether they actually work
 - 🎯 Aspiring software engineer, focused on **AI & data** for real businesses
 - 🏅 **SAP Certified – Joule Studio Developer**
-- 🌌 Off-screen: maths, quantum physics, and training to climb **Kilimanjaro** in 2027 for the Meningitis Research Foundation
 
 ---
 
