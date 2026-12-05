@@ -4,7 +4,7 @@
 
 <h2 align="center">Hi, I'm Elvita 👋</h2>
 
-<p align="center">Computer Science student at TU Dublin who loves building things and learning how they work. Glad you're here!</p>
+<p align="center">Computer Science student at TU Dublin who loves building things and learning how they work.</p>
 
 
 - 🎓 Second-year **BSc Computer Science** student at **TU Dublin**, graduating 2029
